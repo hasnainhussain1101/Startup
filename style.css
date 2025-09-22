@@ -1,0 +1,410 @@
+.head{
+    width: auto;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    margin-left: -10px;
+    margin-right: -10px;
+    position: sticky;
+    
+}
+.logo{
+    height: 48px;
+    width: 50%;
+    padding-top: 19px;
+    padding-left: 50px;
+}
+.logo img{
+    cursor: pointer;
+}
+.nav{
+    height: 17px;
+    width: 45.9%;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.nav .button1 {
+    width: 80px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(246, 112, 63);
+    margin-top: 15px;
+    color: white;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.data1 {
+    background-color: rgb(242, 205, 150);
+    height: 508px;
+    margin-left: -8px;
+    width: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    cursor: default;
+}
+.data1 .hehe {
+    color: orangered;
+}
+.data1 button {
+    background-color: rgb(246, 112, 63);
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    width: 115px;
+    color: white;
+}
+.material{
+    width: 380px;
+}.main img{
+    width: 650px;
+    position: absolute;
+    top: 58px;
+    left: 615px;
+}
+.button1:hover{
+    background-color: orangered;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.exploreus:hover {
+    background-color: orangered;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.5s;
+}
+.hd1:hover , .hd2:hover , .hd3:hover , .hd5:hover{
+    color: orange;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.hd4:hover {
+    color: orange;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: orange;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  color: white;
+  font-weight: 600;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover {
+    background-color: #ddd;
+    transition: 0.3s;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.text{
+    width: 410px;
+    color: rgb(122, 122, 122);
+}
+.services{
+    width: 320px;
+}
+.second-div{
+    display: flex;
+    justify-content: space-around;
+}
+.inside1 , .inside2 , .inside3 {
+    width: 260px;
+}
+.card1 , .card2 , .card3 {
+    border: solid 1px rgb(161, 159, 159);
+    width: 400px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.card1:hover , .card2:hover , .card3:hover {
+    border: none;
+    box-shadow: 0px 4px 4px 4px rgb(135, 135, 135);
+    transition: 0.3s;
+}
+.cards {
+    display: flex;
+    justify-content: space-around;
+}
+.card1 h4:hover , .card2 h4:hover , .card3 h4:hover {
+    color: orange;
+    width: 100px;
+    cursor: default;
+    transition: 0.3s;
+}
+.cards p {
+    cursor: default;
+    color: #b0b0b0;
+}
+.first {
+    width: 700px;
+    background-color: bisque;
+    margin-left: -60px;
+    display: flex;
+    justify-content: end;
+}
+.first img {
+    width: 600px;
+}
+.second {
+    width: 450px;
+}
+.philsophy {
+    display: flex;
+    justify-content: space-evenly;
+}
+.plantxt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    cursor: default;
+}
+.plans {
+    background-color: orange;
+    margin-left: -10px;
+    margin-right: -10px;
+    height: 600px;
+}
+.plantxt p {
+    width: 620px;
+}
+.plan-cards {
+    width: 350px;
+    display: flex;
+}
+.btn1 {
+    background-color: white;
+    font-weight: 700;
+    border: 1px solid black;
+    border-radius: 100px;
+    height: 35px;
+    width: 95px;
+}
+.btn2 {
+    background-color: orange;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    height: 45px;
+}
+.btn2:hover {
+    background-color: black;
+    color: white;
+    font-weight: 700px;
+    transition: 0.3s;
+}
+.first-plan {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.first-plan p {
+    cursor: default;
+    width: 350px;
+}
+.second-plan {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.second-plan p {
+    cursor: default;
+    width: 350px;
+}
+.third-plan {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.third-plan p {
+    cursor: default;
+    width: 350px;
+}
+.first-plan h1 , .second-plan h1 , .third-plan h1 {
+    color: orange;
+}
+.customer-text h1{
+    width: 410px;
+}
+.customer-text p{
+    width: 300px;
+}
+.qwerty {
+    width: 300px;
+}
+.minus {
+    color: orange;
+}
+.customer-text {
+    width: 400px;
+    padding-left: 50px;
+}
+.customer {
+    display: flex;
+    justify-content: space-between;
+}
+.image {
+    margin-top: 30px;
+}
+.bg {
+    background-image: url('section-bg1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.bg h1 {
+    color: rgba(255, 255, 255, 0);
+}
+.second-last-main {
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    width: 600px;
+    position: absolute;
+    top: 3490px;
+    left: 550px;
+}
+.head {
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.second-last-main h3 sub {
+    color: rgb(126, 126, 126);
+    font-size: 12px;
+}
+.second-last-main {
+    padding: 30px;
+}
+.last1 , .last2 , .last3 {
+    width: 362px;
+    cursor: pointer;
+}
+.blog-text {
+    position: relative; 
+    left: 14px;
+}
+.last-cards {
+    display: flex;
+    justify-content: space-around;
+}
+.blog-text h3:hover {
+    color: orange;
+    text-decoration: underline;
+    transition: 0.5s;
+}
+.blog-text h3 {
+    width: 270px;
+}
+.outro {
+    background-color: black;
+    margin-left: -10px;
+    margin-right: -10px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 60px;
+}
+.startup-logos .twitter , .facebook , .linkedin , .pinterest {
+    width: 20px;
+    border-radius: 3px;
+}
+.tteexxtt {
+    color: white;
+}
+.outro h3 {
+    color: rgb(149, 148, 148);
+}
+.startup {
+    width: 455px;
+}
+.startup-logos {
+    width: 250px;
+    display: flex;
+    justify-content: space-around;
+}
+.navigation {
+    width: 130px;
+}
+.services {
+    width: 130px;
+}
+.contactus {
+    width: 320px;
+    cursor: default;
+}
+.outro h1 {
+    color: orange;
+}
+.navigation h3 {
+    cursor: pointer;
+    width: 80px;
+}
+.navigation h3:hover {
+    color: white;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+.services h3 {
+    cursor: pointer;
+    width: 105px;
+}
+.services h3:hover {
+    color: white;
+    text-decoration: underline;
+    transition: 0.3s;
+}
+.contactus h2 {
+    cursor: default;
+}
+.services h2 {
+    cursor: default;
+}
+.copyright p {
+    color: white;
+}
+.copyright a {
+    color: orange;
+    text-decoration: none;
+}
+.copyright {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    margin-top: -37px;
+    margin-left: -10px;
+    margin-right: -10px;
+}
